@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<a href="/cauthu/add">Thêm mới</a>
+<table>
+    <tr>
+        <th>Mã cầu thủ</th>
+        <th>Tên</th>
+        <th>Ngày Sinh</th>
+        <th>Kinh Nghiệm</th>
+        <th>Vị trí</th>
+        <th>Hình ảnh</th>
+    </tr>
+    <tr th:each="cauThu,status:${cauthuList}">
+        <td th:text="${status.count}"></td>
+        <td th:text="${cauThu.id}"></td>
+        <td th:text="${cauThu.birthday}"></td>
+        <td th:text="${cauThu.exprience}"></td>
+        <td th:text="${cauThu.location}"></td>
+        <td>
+            <img th:src="@{${cauThu.image}}" alt="Ảnh cầu thủ" width="120" height="160"/>
+        </td>
+
+    </tr>
+</table>
+</body>
+</html>

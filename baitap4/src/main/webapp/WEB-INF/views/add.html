@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Thêm mới</h1>
+<form action="/cauthu/add" method="post" th:object="${cauThu}">
+    Id:
+    <input th:field="*{id}"/><br>
+    Tên cầu thủ
+    <input th:field="*{name}"/><br>
+    Ngày sinh
+    <input type="date" th:field="*{birthday}"/><br>
+    <input th:field="*{exprience}"/><br>
+    <input th:field="*{location}"/><br>
+    Ảnh cầu thủ (link):
+    <input th:field="*{image}"><br>
+
+    <button type="submit">Thêm</button>
+
+</form>
+</body>
+</html>
